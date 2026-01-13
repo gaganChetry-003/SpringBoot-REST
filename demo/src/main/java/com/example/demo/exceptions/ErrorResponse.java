@@ -7,13 +7,13 @@ import lombok.Setter;
 @Setter
 public class ErrorResponse {
 
-    private int status;
+    private int statusCode;
     private String error;
     private String message;
 
     public ErrorResponse(int status,String error,String message)
     {
-        this.status=status;
+        this.statusCode=status;
         this.error=error;
         this.message=message;
     }
